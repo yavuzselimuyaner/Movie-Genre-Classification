@@ -1,13 +1,13 @@
 # Movie Genre Classification
 
-Bu proje, film metin verileri kullanılarak film türlerinin sınıflandırılmasını amaçlar. Not defteri üzerinde veri temizleme, özellik mühendisliği ve sınıflandırma modelleriyle bir akış oluşturulmuştur.
+This project aims to classify movie genres using movie text data. The notebook includes a workflow for data cleaning, feature engineering, and classification modeling.
 
-## Proje Amacı
-- Film başlıkları / plot verileri üzerinden tür tahmini yapmak
-- Veri ön işleme ve modelleme adımlarını görünür hale getirmek
-- Portfolyo için temiz ve anlaşılır bir GitHub projesi oluşturmak
+## Project Goal
+- Predict genres from movie titles and plot data
+- Make the data preprocessing and modeling steps visible and understandable
+- Create a clean and professional GitHub project for portfolio purposes
 
-## Kullanılan Teknolojiler
+## Technologies Used
 - Python
 - pandas
 - numpy
@@ -16,22 +16,22 @@ Bu proje, film metin verileri kullanılarak film türlerinin sınıflandırılma
 - scikit-learn
 - Jupyter Notebook
 
-## Dosyalar
-- `movie_genre_classification.ipynb` : ana analiz ve modelleme not defteri
-- `imdb_processed.csv` : IMDb verileri için işlenmiş veri seti
-- `wiki_processed.csv` : Wikipedia verileri için işlenmiş veri seti
-- `wiki_movie_plots_deduped.csv` : temizlenmiş film plot verisi
-- `requirements-movie-genre.txt` : proje bağımlılıkları
+## Files
+- `movie_genre_classification.ipynb`: main analysis and modeling notebook
+- `imdb_processed.csv`: processed IMDb dataset
+- `wiki_processed.csv`: processed Wikipedia dataset
+- `wiki_movie_plots_deduped.csv`: cleaned movie plot dataset
+- `requirements-movie-genre.txt`: project dependencies
 
-## Kurulum
+## Installation
 ```bash
 pip install -r requirements.txt
 ```
 
-## Çalıştırma
+## Running the Project
 ```bash
 jupyter notebook movie_genre_classification.ipynb
 ```
 
-## Not
-Bu proje, kişisel portfolyo için GitHub üzerinde paylaşılmaya uygun şekilde hazırlanmıştır.
+## Note
+This project has been prepared for sharing on GitHub as a personal portfolio project.
